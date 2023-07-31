@@ -43,4 +43,4 @@ Octokit.js를 활용하여 LICENSE, .gitignore, .gitmessage.txt 자동으로 올
 | Chore    | 그 외 자잘한 수정                                                    |
 
 
-### DCO
+## DCO
