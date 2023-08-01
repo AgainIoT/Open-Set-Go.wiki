@@ -7,7 +7,7 @@ Open-Set-Go 프로젝트에서는 **commit message convention**을 사용하고 
 Git Comment Template을 적용하기 위해서는 다음과 같은 command를 작성해야 합니다.
 
 ```bash
-git config --local commit.template .gitmessag.txt
+git config --local commit.template .gitmessage.txt
 ```
 
 ### Commit Convention
