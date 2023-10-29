@@ -5,9 +5,6 @@ We want to work on projects that are in demand, and we treat these opinions with
 
 ### Expert's opinion
 
-
 ### Beta-Tester's opinion
-
-#### 
 
 ### Open-Set-Go User's Comments
