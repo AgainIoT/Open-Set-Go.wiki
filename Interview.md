@@ -34,6 +34,8 @@ We want to work on projects that are in demand, and we treat these opinions with
 
 > It's such a good service for people who are starting open source projects for the first time. It would be good to actively promote and gather people, and then meet the needs of users so that open-source experts can also use them later.
 
+---
+
 ### Security Specialist Freelance(Mentor of OpenSource Software Developer Competition)
 
 #### Suggestion
