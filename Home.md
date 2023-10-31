@@ -1,11 +1,15 @@
 ![RoadMap](https://github.com/AgainIoT/Open-Set-Go/raw/main/.github/images/roadmap.png)
 
-## **Open-Set-Go v3.0.0(Developing)**
+## **Open-Set-Go v3.0.0(Planning & Developing)**
 
 Vision : Check License Compliance
 
 - [ ] Collecting High Quality's Template System
 - [ ] License Compliance Check
+- [ ] Overall SEO Optimization
+- [ ] Overall performance optimization(Open-Set-Go v2.0.0's Light performance score: 65)
+- [ ] Refactoring Client's Code 
+- [ ] Refactoring Server's Code(Adding Test)
 
 ## **Open-Set-Go v2.0.0(Latest Released)**
 
@@ -44,6 +48,6 @@ Description : Initialize Project
   - [ ] ~Issue Templates Setting Page(*Release delayed to Open-Set-Go v2.0.0*)~
   - [x] CONTRIBUTING.md Setting Page
   - [x] README.md Setting Page
-  - [ ] ~Createing MileStone Page(*Excluded from Open-Set-Go v1.0.0's Roadmap*)~
+  - [ ] ~Creating Milestone Page(*Excluded from Open-Set-Go v1.0.0's Roadmap*)~
   - [x] Sending Mails
 
