@@ -10,6 +10,7 @@ Vision : Check License Compliance
 - [ ] Overall performance optimization(Open-Set-Go v2.0.0's Light performance score: 65)
 - [ ] Refactoring Client's Code 
 - [ ] Refactoring Server's Code(Adding Test)
+- [ ] Build Collecting Template System
 
 ## **Open-Set-Go v2.0.0(Latest Released)**
 
