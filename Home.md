@@ -11,6 +11,7 @@ Vision : Check License Compliance
 - [ ] Refactoring Client's Code 
 - [ ] Refactoring Server's Code(Adding Test)
 - [ ] Build Collecting Template System
+- [ ] Localization(en & ko & ...)
 
 ## **Open-Set-Go v2.0.0(Latest Released)**
 
