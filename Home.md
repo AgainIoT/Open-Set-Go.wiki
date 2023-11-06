@@ -12,6 +12,7 @@ Vision : Check License Compliance
 - [ ] Refactoring Server's Code(Adding Test)
 - [ ] Build Collecting Template System
 - [ ] Localization(en & ko & ...)
+- [ ] Minimize GitHub OAuth permissions
 
 ## **Open-Set-Go v2.0.0(Latest Released)**
 
