@@ -1,6 +1,6 @@
 ![RoadMap](https://github.com/AgainIoT/Open-Set-Go/raw/main/.github/images/roadmap.png)
 
-## **Open-Set-Go v3.0.0(Planning & Developing)**
+## **Open-Set-Go v3.0.0(Planning)**
 
 Vision : Check License Compliance
 
@@ -13,6 +13,12 @@ Vision : Check License Compliance
 - [ ] Build Collecting Template System
 - [ ] Localization(en & ko & ...)
 - [ ] Minimize GitHub OAuth permissions
+- [ ] Page Separation(Reveiw Feature & Starting Feature)
+- [ ] Using Elastic Search to Add Searching feature
+- [ ] Template Recommend Feature
+
+(Optional)
+- [ ] Migration to Next.js
 
 ## **Open-Set-Go v2.0.0(Latest Released)**
 
